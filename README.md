@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Mono-ha** · *c. 1968 – 1970s*
+**Baroque** · *c. 1600 – 1750*
 
-Japanese contemporary movement exploring relations between unaltered natural and industrial materials in physical space.
+Used dramatic light and shadow, dynamic movement, and emotional intensity to evoke direct sensory response.
 
-*Key figure:* Lee Ufan
+*Key figure:* Caravaggio
 <!--MOVEMENT:END-->
 
 ---
