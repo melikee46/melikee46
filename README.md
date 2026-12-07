@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Impressionism** · *c. 1860s – 1880s*
+**Post-Impressionism** · *c. 1886 – 1905*
 
-Captured fleeting sensations of natural light and everyday scenes through rapid, visible brushwork and unmixed color.
+Extended Impressionism's vivid palette while introducing structured geometry, symbolic depth, and subjective expression.
 
-*Key figure:* Claude Monet
+*Key figure:* Paul Cézanne
 <!--MOVEMENT:END-->
 
 ---
@@ -78,10 +78,10 @@ Captured fleeting sensations of natural light and everyday scenes through rapid,
 
 <!--REPOS:START-->
 - [melikee46](https://github.com/melikee46/melikee46)
+- [ford-otosan-game](https://github.com/melikee46/ford-otosan-game)
 - [staleness-minimization-sensing](https://github.com/melikee46/staleness-minimization-sensing)
 - [financo](https://github.com/melikee46/financo)
 - [kutlama](https://github.com/melikee46/kutlama)
-- [art-history-map](https://github.com/melikee46/art-history-map)
 <!--REPOS:END-->
 
 ---
