@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Post-Impressionism** · *c. 1886 – 1905*
+**Fauvism** · *c. 1904 – 1908*
 
-Extended Impressionism's vivid palette while introducing structured geometry, symbolic depth, and subjective expression.
+Liberated pure color from representational duty, prioritizing emotional vibrancy through raw, intense paintwork.
 
-*Key figure:* Paul Cézanne
+*Key figure:* Henri Matisse
 <!--MOVEMENT:END-->
 
 ---
