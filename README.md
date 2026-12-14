@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Minimalism** · *c. 1960s – 1970s*
+**Bauhaus** · *1919 – 1933*
 
-Stripped artwork to its purest geometric forms and industrial materials, removing metaphor and artist gesture.
+Bridged fine arts, craft, and industrial technology under the ideal of unified, functional design.
 
-*Key figure:* Donald Judd
+*Key figure:* Wassily Kandinsky
 <!--MOVEMENT:END-->
 
 ---
