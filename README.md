@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Surrealism** · *c. 1924 – 1940s*
+**Abstract Expressionism** · *c. 1940s – 1950s*
 
-Bridged conscious reality and the unconscious mind through dreamlike juxtapositions and automatism.
+Conveyed universal psychological themes through gestural mark-making, spontaneous action, and expansive color fields.
 
-*Key figure:* René Magritte
+*Key figure:* Mark Rothko
 <!--MOVEMENT:END-->
 
 ---
