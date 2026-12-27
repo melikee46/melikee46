@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Pop Art** · *c. 1950s – 1960s*
+**Minimalism** · *c. 1960s – 1970s*
 
-Blurred the boundary between high art and consumer culture by repurposing mass media, comics, and commercial goods.
+Stripped artwork to its purest geometric forms and industrial materials, removing metaphor and artist gesture.
 
-*Key figure:* Andy Warhol
+*Key figure:* Donald Judd
 <!--MOVEMENT:END-->
 
 ---
