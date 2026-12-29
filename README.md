@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Bauhaus** · *1919 – 1933*
+**Art Nouveau** · *c. 1890 – 1910*
 
-Bridged fine arts, craft, and industrial technology under the ideal of unified, functional design.
+Drew inspiration from organic structures, featuring curvilinear whiplash rhythms and stylized floral motifs.
 
-*Key figure:* Wassily Kandinsky
+*Key figure:* Gustav Klimt
 <!--MOVEMENT:END-->
 
 ---
