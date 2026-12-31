@@ -44,11 +44,11 @@
 ### 🎨 Today's movement
 
 <!--MOVEMENT:START-->
-**Mono-ha** · *c. 1968 – 1970s*
+**Renaissance** · *14th – 17th century*
 
-Japanese contemporary movement exploring relations between unaltered natural and industrial materials in physical space.
+Revived classical philosophy and proportion, introducing linear perspective and naturalistic observation to European art.
 
-*Key figure:* Lee Ufan
+*Key figure:* Leonardo da Vinci
 <!--MOVEMENT:END-->
 
 ---
